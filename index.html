@@ -1,0 +1,213 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Batalha de comidas piauienses</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="login-area">
+    <div class="login-card">
+      <span class="login-tag">Evento gastronômico</span>
+
+      <h1>Batalha de comidas <strong>piauienses</strong></h1>
+
+      <p>Preencha seus dados para acessar o site do evento.</p>
+
+      <form class="login-form" action="#inicio" method="get">
+        <div class="form-group">
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+        </div>
+
+        <div class="form-group">
+          <label for="cpf">CPF</label>
+          <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="telefone">Telefone</label>
+          <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required>
+        </div>
+
+        <button type="submit" class="button button-primary">
+          Entrar no evento
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <div id="inicio" class="site-content">
+    <header class="site-header">
+      <a href="#inicio" class="logo">
+        Batalha de comidas <span>piauienses</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#inicio" class="active">Início</a>
+        <a href="sobre.html#sobre">Sobre o evento</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-section">
+        <div class="hero-content">
+          <span class="event-label">Cultura e gastronomia regional</span>
+
+          <h1>Batalha de comidas piauienses</h1>
+
+          <p>
+            Uma celebração dos sabores, das tradições e da identidade
+            gastronômica do Piauí.
+          </p>
+
+          <a href="#piaui" class="button button-primary">
+            Conheça o Piauí
+          </a>
+        </div>
+      </section>
+
+      <section id="piaui" class="content-section">
+        <div class="section-heading">
+          <span class="section-label">Conheça nossa terra</span>
+          <h2>O Piauí em três olhares</h2>
+        </div>
+
+        <div class="topics-grid">
+          <article class="topic-card">
+            <div class="topic-icon">✦</div>
+
+            <h3>Um pouco sobre o Piauí</h3>
+
+            <p>
+              O Piauí é um estado brasileiro marcado por sua história,
+              hospitalidade e diversidade. Sua culinária reúne ingredientes
+              regionais, receitas tradicionais e sabores transmitidos entre
+              gerações.
+            </p>
+          </article>
+
+          <article class="topic-card">
+            <div class="topic-icon">♬</div>
+
+            <h3>A cultura do Piauí</h3>
+
+            <p>
+              A cultura piauiense está presente nas festas populares, nas
+              danças, na música, no artesanato e principalmente na maneira
+              acolhedora com que suas tradições são preservadas.
+            </p>
+          </article>
+
+          <article class="topic-card">
+            <div class="topic-icon">⌖</div>
+
+            <h3>As paisagens do Piauí</h3>
+
+            <p>
+              O estado possui paisagens variadas, com rios, chapadas,
+              cachoeiras, parques nacionais e formações naturais que revelam
+              a beleza e a riqueza do território piauiense.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="dishes-section">
+        <div class="section-heading">
+          <span class="section-label">Gastronomia regional</span>
+          <h2>Sabores que representam o Piauí</h2>
+        </div>
+
+        <div class="dishes-grid">
+          <article class="dish-card dish-maria">
+            <span class="dish-number">01</span>
+
+            <div>
+              <h3>Maria Isabel</h3>
+              <p>
+                Arroz preparado com carne de sol e temperos regionais.
+              </p>
+            </div>
+          </article>
+
+          <article class="dish-card dish-bolo-frito">
+            <span class="dish-number">02</span>
+
+            <div>
+              <h3>Bolo Frito</h3>
+              <p>
+                Quitute tradicional piauiense, crocante por fora e macio por dentro.
+              </p>
+            </div>
+          </article>
+
+          <article class="dish-card dish-panelada">
+            <span class="dish-number">03</span>
+
+            <div>
+              <h3>Panelada</h3>
+              <p>
+                Prato tradicional preparado com temperos marcantes e sabor regional.
+              </p>
+            </div>
+          </article>
+
+          <article class="dish-card dish-pacoca">
+            <span class="dish-number">04</span>
+
+            <div>
+              <h3>Paçoca de Carne de Sol</h3>
+              <p>
+                Carne de sol desfiada e misturada com farinha e temperos.
+              </p>
+            </div>
+          </article>
+
+          <article class="dish-card dish-bomba">
+            <span class="dish-number">05</span>
+
+            <div>
+              <h3>Bomba</h3>
+              <p>
+                Doce popular encontrado nas mesas e celebrações piauienses.
+              </p>
+            </div>
+          </article>
+
+          <article class="dish-card dish-peta">
+            <span class="dish-number">06</span>
+
+            <div>
+              <h3>Pêta</h3>
+              <p>
+                Preparação leve e crocante que faz parte da cultura culinária regional.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Batalha de comidas piauienses</p>
+      <p>Cultura, tradição e gastronomia regional.</p>
+    </footer>
+  </div>
+
+</body>
+</html>
